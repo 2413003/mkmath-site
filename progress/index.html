@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Your maths progress | MK Math</title>
+<meta name="description" content="Record your score on every GCSE or A-level maths paper, see it on a graph, and keep a list of the questions to go over.">
+<link rel="canonical" href="https://mkmath.co.uk/progress/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MK Math">
+<meta property="og:title" content="Your maths progress | MK Math">
+<meta property="og:description" content="Record your score on every GCSE or A-level maths paper, see it on a graph, and keep a list of the questions to go over.">
+<meta property="og:url" content="https://mkmath.co.uk/progress/">
+<meta property="og:image" content="https://mkmath.co.uk/assets/images/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" type="image/svg+xml" href="../assets/images/logo.svg">
+<link rel="icon" type="image/png" sizes="96x96" href="../assets/images/favicon.png">
+<link rel="apple-touch-icon" href="../assets/images/apple-touch-icon.png">
+<link rel="preload" as="font" type="font/woff2" href="../assets/fonts/sora.woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/mk.css">
+<link rel="stylesheet" href="../assets/css/tools.css">
+<script src="../assets/js/config.js" defer></script>
+<script src="../assets/js/data.js" defer></script>
+<script src="../assets/js/store.js" defer></script>
+<script src="../assets/js/chart.js" defer></script>
+<script src="../assets/js/celebrate.js" defer></script>
+<script src="../assets/js/progress.js" defer></script>
+<script src="../assets/js/header.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="mkh-host"><div class="mkh"><div class="mkh-bar">
+<a class="mkh-brand" href="../"><svg viewBox="0 0 32 32" fill="none" stroke="#2348f0" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 18.5l3.5-2L13 26 20.5 6.5H29"/></svg><span>MK Math</span></a>
+<nav class="mkh-nav" aria-label="Main"><a href="../#join" data-sessions>Sessions</a><a class="mkh-md" href="../papers/">Papers</a><a class="mkh-lg" href="../#teacher">Teacher time</a><a class="mkh-md" href="../progress/" aria-current="page">Progress</a></nav>
+<button class="mkh-btn" type="button" aria-expanded="false" aria-controls="mkh-menu" data-mkh-toggle><svg class="mkh-ico mkh-bars" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7.5h16M4 12h16M4 16.5h16"/></svg><svg class="mkh-ico mkh-x" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></svg><span class="mkh-label">Menu</span></button>
+</div>
+<nav class="mkh-panel" id="mkh-menu" aria-label="Menu" hidden><div class="mkh-panel-in">
+<div class="mkh-group"><p class="mkh-gh" id="mkh-g0">Practise</p><ul aria-labelledby="mkh-g0"><li><a href="../#join" data-sessions>Sessions<small>Past papers, as a group</small></a></li><li><a href="../papers/">Find your paper<small>By level and exam board</small></a></li><li><a href="../#question">Question of the day</a></li></ul></div>
+<div class="mkh-group"><p class="mkh-gh" id="mkh-g1">Improve</p><ul aria-labelledby="mkh-g1"><li><a href="../progress/" aria-current="page">Your progress<small>Every score in one place</small></a></li><li><a href="../#teacher">Teacher time<small>Go through what you weren’t sure about</small></a></li></ul></div>
+<div class="mkh-group"><p class="mkh-gh" id="mkh-g2">MK Math</p><ul aria-labelledby="mkh-g2"><li><a href="../#questions">Common questions</a></li><li><a href="../#join" data-contact>Contact</a></li><li><a href="https://mkchess.co.uk">MK Chess</a></li></ul></div>
+</div></nav><div class="mkh-scrim" aria-hidden="true"></div></div></header>
+<main id="main" class="wrap">
+<div class="shared" id="shared" hidden><p id="shared-p"></p><div class="btns"><button type="button" class="btn small" id="shared-save">Save to this device</button><button type="button" class="btn quiet small" id="shared-close">Close</button></div></div>
+<div class="tool-top"><h1>Your progress</h1><p class="sub" id="line">Add a paper to plot your first point.</p></div>
+<div class="prog">
+<section class="main" aria-label="Scores">
+<div class="board"><ul class="nums" id="nums"></ul><div id="graph"></div><ul class="key"><li><svg viewBox="0 0 14 14" aria-hidden="true"><circle class="gr-solo" cx="7" cy="7" r="6"/></svg>On your own</li><li><svg viewBox="0 0 14 14" aria-hidden="true"><path class="gr-pair" d="M7 0l7 7-7 7-7-7z"/></svg>In a pair</li></ul></div>
+<div class="btns acts"><button type="button" class="btn" id="add">Add a paper</button><button type="button" class="btn quiet" id="target">Set a target</button><button type="button" class="btn quiet" id="example">See an example</button></div>
+<div id="papers-sec" hidden><h2>Papers</h2><ol class="plist" id="plist"></ol></div>
+</section>
+<aside class="side" aria-label="What’s next">
+<section id="over-sec"><h2>To go over</h2><ul class="over" id="over"></ul><p class="note" id="over-none">When you add a paper, note the questions you weren’t sure about. They’ll wait here until you tick them off.</p><a class="btn quiet small" id="over-go" href="../#teacher" hidden>Go through them with a teacher</a></section>
+<section><h2>Milestones</h2><ul class="miles" id="miles"></ul></section>
+<section id="share-sec"><h2>Share or move your scores</h2><p class="note">Your link opens your graph on any device. Send it to a parent or teacher, or to yourself.</p><button type="button" class="btn quiet small" id="share" disabled>Copy my link</button></section>
+</aside></div>
+<p class="note saved" id="saved">Scores are saved on this device only. Clearing your browser data removes them, so copy your link now and then as a backup.</p>
+</main>
+
+<dialog id="dlg" aria-labelledby="dlg-h"><form id="f" novalidate>
+<header><h2 id="dlg-h">Add a paper</h2><button type="button" class="x" id="dlg-x" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></header>
+<div class="two"><label class="field"><span>Level</span><select id="f-level" name="level"><option value="gf">GCSE Foundation</option><option value="gh">GCSE Higher</option><option value="al">A-level</option><option value="x">Another paper</option></select></label>
+<label class="field" id="w-board"><span>Exam board</span><select id="f-board" name="board"></select></label></div>
+<div class="two"><label class="field" id="w-paper"><span>Paper</span><select id="f-paper" name="paper"></select></label>
+<label class="field" id="w-name" hidden><span>Name of paper</span><input type="text" id="f-name" name="name" maxlength="40" autocomplete="off"></label>
+<label class="field"><span>Exam series <small>optional</small></span><input type="text" id="f-series" name="series" maxlength="40" placeholder="June 2023" list="series" autocomplete="off"><datalist id="series"></datalist></label></div>
+<fieldset><legend class="legend">Your score</legend><div class="score"><input type="text" inputmode="numeric" id="f-score" name="score" maxlength="4" autocomplete="off" aria-label="Marks scored"><span>out of</span><input type="text" inputmode="numeric" id="f-total" name="total" maxlength="4" autocomplete="off" aria-label="Total marks"></div></fieldset>
+<fieldset><legend class="legend">How did you do it?</legend><div class="chips"><label class="chip"><input type="radio" name="how" value="solo" checked><span>On your own</span></label><label class="chip"><input type="radio" name="how" value="pair"><span>In a pair</span></label></div></fieldset>
+<label class="field"><span>Questions to go over <small>optional</small></span><input type="text" id="f-unsure" name="unsure" placeholder="7, 12b, 18" autocomplete="off" maxlength="200"></label>
+<label class="field"><span>Date</span><input type="date" id="f-date" name="date"></label>
+<p class="err" id="f-err" role="alert" hidden></p>
+<div class="btns"><button class="btn" id="f-save">Save paper</button><button type="button" class="btn quiet" id="f-del" hidden>Delete</button></div>
+</form></dialog>
+
+<dialog id="tdlg" aria-labelledby="t-h"><form id="t" novalidate>
+<header><h2 id="t-h">Set a target</h2><button type="button" class="x" id="t-x" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></header>
+<div class="score"><input type="text" inputmode="numeric" id="t-in" maxlength="3" autocomplete="off" aria-label="Target percentage"><span>%</span></div>
+<p class="err" id="t-err" role="alert" hidden></p>
+<div class="btns"><button class="btn">Save target</button><button type="button" class="btn quiet" id="t-clear" hidden>Remove target</button></div>
+</form></dialog>
+<footer class="foot"><div class="wrap">
+<nav aria-label="Footer"><a href="../#join" data-sessions>Sessions</a><a href="../papers/">Papers</a><a href="../#teacher">Teacher time</a><a href="../progress/">Progress</a><a href="../#questions">Questions</a><a href="../#join" data-contact>Contact</a></nav>
+<p>MK Math, Milton Keynes. Show your working.</p>
+<p><a href="https://mkchess.co.uk">From the people behind MK Chess</a></p>
+</div></footer>
+</body>
+</html>
