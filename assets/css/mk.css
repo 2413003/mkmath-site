@@ -81,8 +81,8 @@ h3 { font: 700 20px/1.3 var(--font); letter-spacing: -.01em; }
 .mkh::before { content: ""; position: absolute; inset: 0; z-index: -1; background: rgba(255, 255, 255, .92); -webkit-backdrop-filter: saturate(180%) blur(20px); backdrop-filter: saturate(180%) blur(20px); transition: box-shadow .2s ease; }
 .mkh-scrolled .mkh::before, .mkh-open .mkh::before { box-shadow: 0 1px 0 var(--line); }
 .mkh-bar { display: flex; align-items: center; height: var(--mkh-h); padding: 0 var(--mkh-pad); }
-.mkh-brand { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; margin-right: auto; padding-right: 8px; text-decoration: none; font: 700 18px/1 var(--font); letter-spacing: -.02em; white-space: nowrap; }
-.mkh-brand svg { width: 24px; height: 24px; }
+.mkh-brand { display: inline-flex; align-items: center; gap: .4em; min-height: 44px; margin-right: auto; padding-right: 8px; text-decoration: none; font: 700 18px/1 var(--font); letter-spacing: -.02em; white-space: nowrap; }
+.mkh-brand svg { position: relative; top: -.025em; width: .73em; height: .73em; overflow: visible; }      /* .73em is the height of a Sora capital, so the plus matches the name */
 .mkh-nav { display: flex; align-items: center; gap: 2px; }
 .mkh-nav a { position: relative; display: inline-flex; align-items: center; min-height: 44px; padding: 0 10px; border-radius: 10px; text-decoration: none; font: 500 16px/1 var(--font); white-space: nowrap; transition: background-color .15s ease; }
 .mkh-nav a:hover { background: var(--panel); }
