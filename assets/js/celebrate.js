@@ -11,7 +11,7 @@
     if (box) return;
     live = document.createElement('div'); live.className = 'sr'; live.setAttribute('role', 'status'); document.body.appendChild(live);
     box = document.createElement('div'); box.className = 'toast';
-    box.innerHTML = '<span class="toast-ico"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 18.5l3.5-2L13 26 20.5 6.5H29"/></svg></span><span class="toast-body"><strong></strong><span></span></span><button type="button" hidden></button>';
+    box.innerHTML = '<span class="toast-ico"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 6v20M6 16h20"/></svg></span><span class="toast-body"><strong></strong><span></span></span><button type="button" hidden></button>';
     document.body.appendChild(box);
   }
   function host() { var d = document.querySelector('dialog[open]'); return d || document.body; }   // stay visible above an open dialog
