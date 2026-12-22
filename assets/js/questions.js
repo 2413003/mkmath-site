@@ -206,6 +206,7 @@
   }
   window.MKMQuestion = function (tier, date) { return make(tier, dayNumber(date || new Date())); };
   window.MKMQuestion.make = make;
+  window.MKMQuestion.bank = BANK; window.MKMQuestion.rng = rng;     // personal papers use these too (bank.js)
 
   // Read a typed answer: "£52", "x = 7", "3/4", "7.39 cm", "1,250". Returns a number, or null if it isn't one.
   window.MKMQuestion.parse = function (s) {

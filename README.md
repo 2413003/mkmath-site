@@ -10,6 +10,17 @@ Edit `assets/js/config.js`. It's the only file you need.
 - **Prices:** blank means hidden.
 - **Sign-ups:** they arrive by email, at the same address as MK Chess. Add a form service address to receive them directly.
 
+## Your paper
+
+`paper/` writes each student their own GCSE paper, has them mark it line by line, and writes the next one from the marks they dropped.
+
+- `assets/js/bank.js`: the questions, all our own, each made fresh from a seed. Every line of a mark scheme is one mark. Add new questions at the end of the file only, because a student's link stores each question by its place in the list.
+- `assets/js/tutor.js`: works out a level for each topic from the marks, and chooses the next paper.
+- `assets/js/paper.js` and `assets/css/paper.css`: the screens, and the printed paper.
+- `tests/`: run these before every push. They need Node, Python with sympy, and Chrome with Playwright; `tests/README.md` says how.
+
+Never add a question from a real past paper: they belong to the exam boards.
+
 ## Each year
 
 Update the exam dates in `assets/js/data.js`. Dates that have passed hide themselves.

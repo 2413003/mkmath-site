@@ -1,0 +1,84 @@
+/* MK Math: your paper. Screen first, then print. The exam-paper look (.paper) comes from mk.css. */
+.yp { max-width: 720px; margin: 0 auto; padding: 28px 16px 0; }
+.yp h1:focus, .yp h2:focus { outline: none; }
+.yp .lead { margin-top: 14px; font-size: clamp(18px, 2.2vw, 20px); line-height: 1.5; color: var(--mute); text-wrap: pretty; }
+.yp form { display: grid; gap: 26px; margin-top: 32px; }
+.yp .legend small { display: block; margin-top: 2px; }
+.yp .btn.wide { width: 100%; min-height: 56px; }
+.yp .note { margin-top: 14px; color: var(--mute); font-size: 16px; line-height: 1.5; }
+.three { display: grid; gap: 22px; margin-top: 56px; padding-top: 32px; border-top: 1px solid var(--line); }
+.three li strong { display: block; font: 700 20px/1.3 var(--font); letter-spacing: -.01em; }
+.three li span { display: block; margin-top: 4px; color: var(--mute); }
+@media (min-width: 720px) { .yp { padding-top: 52px; } .three { grid-template-columns: repeat(3, 1fr); } }
+
+/* ---------- The paper ---------- */
+.desk { margin: 20px 8px 0; padding: 20px 10px; border-radius: 24px; }
+.exam { max-width: 760px; margin: 0 auto; padding: 26px 20px 30px; font-size: 19px; line-height: 1.55; }
+.cov { padding-bottom: 22px; border-bottom: 1.5px solid #16161a; }
+.cov h1, .cov h2 { font: 700 34px/1.1 var(--print); letter-spacing: 0; }
+.cov dl { display: grid; grid-template-columns: auto 1fr; gap: 4px 18px; margin: 14px 0 0; }
+.cov dt { font-weight: 700; } .cov dd { margin: 0; }
+.cov p { margin-top: 14px; }
+.q { padding: 26px 0 0; }
+.q-in { display: grid; grid-template-columns: 34px minmax(0, 1fr); }
+.q-in > strong { font-weight: 700; }
+.q p + p, .q .fig, .q .fig + p, .q p + div, .q div + p { margin-top: 10px; }
+.q-m { margin-top: 12px; text-align: right; font-weight: 700; }
+.q-space { display: none; }
+.calcs { float: right; margin-left: 10px; }
+.fr { display: inline-flex; flex-direction: column; vertical-align: middle; text-align: center; line-height: 1.15; margin: 0 3px; font-size: .92em; }
+.fr > span { padding: 0 4px 2px; } .fr > span + span { padding: 2px 4px 0; border-top: 1.3px solid currentColor; }
+.exam sup, .mk sup { font-size: .68em; line-height: 0; }
+.rt { border-top: 1.3px solid currentColor; padding: 1px 2px 0; }
+.vec { position: relative; font-style: italic; white-space: nowrap; }
+.vec::before { content: '→'; position: absolute; left: 0; right: 0; top: -.95em; text-align: center; font-style: normal; font-size: .8em; line-height: 1; transform: scaleX(1.5); }
+.dt { position: relative; } .dt::before { content: ''; position: absolute; left: 50%; top: .02em; width: .13em; height: .13em; margin-left: -.065em; border-radius: 50%; background: currentColor; }
+.mid { display: block; text-align: center; }
+.tb { border-collapse: collapse; font-size: 18px; } .tb th, .tb td { min-width: 46px; padding: 5px 12px; border: 1px solid #16161a; text-align: center; font-weight: 400; } .tb th { font-weight: 700; }
+.fig { display: block; max-width: 100%; height: auto; fill: none; stroke: #16161a; stroke-width: 1.6; stroke-linejoin: round; stroke-linecap: round; }
+.fig text { fill: #16161a; stroke: none; font: 17px var(--print); } .fig .dot { fill: #16161a; }
+.end-q { margin-top: 30px; text-align: center; font-weight: 700; }
+.bar { position: sticky; bottom: 0; z-index: 20; display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 16px calc(12px + env(safe-area-inset-bottom)); background: rgba(255, 255, 255, .95); box-shadow: 0 -1px 0 var(--line); }
+.bar output { font: 700 26px/1 var(--font); letter-spacing: -.02em; font-variant-numeric: tabular-nums; }
+.bar .btns { flex-wrap: nowrap; } .bar .btn { white-space: nowrap; }
+@media (min-width: 760px) { .desk { margin: 28px 24px 0; padding: 40px 24px; border-radius: 32px; } .exam { padding: 44px 56px 52px; } }
+
+/* ---------- Marking ---------- */
+.steps-i { display: flex; gap: 4px; margin-bottom: 20px; }
+.steps-i i { flex: 1; height: 6px; border-radius: 3px; background: var(--square); } .steps-i i.on { background: var(--blue); }
+.mk { padding: 20px 18px 22px; border: 1px solid var(--line); font-size: 19px; line-height: 1.5; box-shadow: none; border-radius: 16px; } .mk .q { padding-top: 0; }
+.sch { display: grid; gap: 8px; margin-top: 22px; }
+.sch button { -webkit-appearance: none; appearance: none; display: grid; grid-template-columns: 34px minmax(0, 1fr); gap: 12px; align-items: center; width: 100%; min-height: 60px; padding: 12px 14px; border: 1.5px solid var(--line); border-radius: 14px; background: #fff; font: 18px/1.45 var(--print); text-align: left; cursor: pointer; }
+.sch button i.t { display: grid; place-items: center; width: 34px; height: 34px; border: 1.5px solid #c7c7cc; border-radius: 9px; }
+.sch button svg { width: 20px; height: 20px; fill: none; stroke: #fff; stroke-width: 3.4; stroke-linecap: round; stroke-linejoin: round; }
+.sch button[aria-pressed="true"] { border-color: var(--blue); background: var(--wash); } .sch button[aria-pressed="true"] i.t { border-color: var(--blue); background: var(--blue); }
+.quickm { margin-top: 14px; }
+.nav2 { position: sticky; bottom: 0; display: flex; gap: 10px; margin-top: 22px; padding: 14px 0 calc(14px + env(safe-area-inset-bottom)); background: linear-gradient(rgba(255, 255, 255, 0), #fff 14px); }
+.nav2 .btn { flex: 1; min-height: 56px; } .nav2 .btn.quiet { flex: 0 0 auto; }
+
+/* ---------- Results ---------- */
+.sc { display: flex; align-items: baseline; gap: 10px; font: 700 clamp(72px, 20vw, 120px)/.95 var(--font); letter-spacing: -.05em; }
+.sc small { font: 600 24px/1 var(--font); letter-spacing: -.01em; color: var(--mute); }
+.lev { margin-top: 24px; padding: 22px; border-radius: 24px; background: var(--wash); }
+.lev strong { display: block; font: 700 clamp(23px, 5.6vw, 34px)/1.15 var(--font); letter-spacing: -.02em; }
+.lev p { margin-top: 8px; }
+.scale { position: relative; display: flex; margin-top: 18px; } .scale span { flex: 1; text-align: center; padding: 10px 0 0; font: 600 15px/1 var(--font); color: var(--mute); }
+.scale::before { content: ''; position: absolute; left: 0; right: 0; top: 0; height: 6px; border-radius: 3px; background: #fff; }
+.scale i { position: absolute; top: 0; height: 6px; border-radius: 3px; background: var(--blue); }
+.yp h2 { margin-top: 48px; font-size: clamp(28px, 6vw, 36px); }
+.wins { margin-top: 16px; } .wins li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 4px 16px; padding: 18px 0; border-bottom: 1px solid var(--line); }
+.wins strong { font: 700 20px/1.3 var(--font); } .wins b { font: 700 20px/1.3 var(--font); color: var(--blue); white-space: nowrap; } .wins span { grid-column: 1 / -1; color: var(--mute); }
+.all { margin-top: 22px; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); } .all summary { display: flex; align-items: center; min-height: 58px; font-weight: 600; cursor: pointer; }
+.all li { display: grid; grid-template-columns: minmax(0, 1fr) 40%; gap: 14px; align-items: center; padding: 9px 0; font-size: 16px; line-height: 1.3; } .all ul { padding-bottom: 18px; }
+.all .b { height: 10px; border-radius: 5px; background: var(--panel); overflow: hidden; } .all .b i { display: block; height: 100%; border-radius: 5px; background: var(--blue); }
+.hist { margin-top: 12px; } .hist li { display: flex; justify-content: space-between; gap: 12px; padding: 14px 0; border-bottom: 1px solid var(--line); } .hist span { color: var(--mute); }
+.go { display: grid; gap: 10px; margin-top: 32px; }
+.shared-b { padding: 16px 18px; margin-bottom: 26px; border-radius: 16px; background: var(--panel); font-weight: 600; }
+
+/* ---------- Print: a real paper, with space to work ---------- */
+@media print {
+  @page { size: A4; margin: 14mm 15mm; }
+  body { background: #fff; } .mkh-host, .foot, .bar, .skip, .no-print { display: none !important; }
+  .desk { margin: 0; padding: 0; background: none !important; border-radius: 0; } .exam { max-width: none; padding: 0; box-shadow: none; font-size: 12.5pt; }
+  .q { break-inside: avoid; } .q-space { display: block; height: calc(var(--m) * 17mm + 6mm); } .q-m { margin-top: 0; }
+}
