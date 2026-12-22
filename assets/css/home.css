@@ -183,3 +183,15 @@
 }
 .ask .faq { margin-top: 24px; }
 @media (min-width: 900px) { .ask { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.9fr); gap: 56px; align-items: start; } .ask .faq { margin-top: 0; } }
+
+/* ---------- The next session, the price, and booking ---------- */
+.hero-next { margin-top: 18px; font-weight: 600; color: #fff; } .hero-next:empty { display: none; }
+.solo .ln.score, .solo .ink { display: none; }
+.row-soon { flex: 0 0 auto; color: var(--mute); font-size: 16px; }
+.price-in { display: grid; gap: 26px; justify-items: start; } @media (min-width: 760px) { .price-in { grid-template-columns: minmax(0, 1fr) auto; align-items: center; } }
+.dates { display: grid; gap: 8px; } .date { position: relative; display: block; } .date input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
+.date > span { display: block; padding: 14px 52px 14px 16px; border: 1px solid #c7c7cc; border-radius: 16px; background: #fff; } .date strong, .date span span, .date small { display: block; } .date strong { font: 600 17px/1.35 var(--font); } .date span span, .date small { margin-top: 2px; font-size: 16px; line-height: 1.4; color: var(--mute); }
+.date > span::after { content: ''; position: absolute; right: 16px; top: 50%; width: 26px; height: 26px; margin-top: -13px; border: 1.5px solid #c7c7cc; border-radius: 50%; background: #fff; }
+.date input:checked + span { border-color: var(--blue); box-shadow: inset 0 0 0 1px var(--blue); background: var(--wash); } .date input:checked + span::after { border: 8px solid var(--blue); } .date input:focus-visible + span { outline: 3px solid var(--blue); outline-offset: 2px; }
+.booked { display: grid; gap: 18px; } .booked h3 { font-size: clamp(26px, 4vw, 34px); letter-spacing: -.02em; line-height: 1.15; } .booked h3:focus { outline: none; } .booked p { line-height: 1.5; } .b-date strong, .b-date span { display: block; } .b-date span { color: var(--mute); }
+@media (max-width: 599px) { .row { display: grid; grid-template-columns: 60px minmax(0, 1fr) auto; } .row-main { display: contents; } .row-main strong { grid-column: 2; align-self: end; } .row-main span { grid-column: 2; } .row-main .row-more { grid-column: 2 / -1; } .row-date { grid-row: 1 / span 2; align-self: start; } .row > .btn, .row > .row-soon { grid-column: 3; grid-row: 1 / span 2; } .row { gap: 0 14px; padding: 16px 0; } .row-main span { margin-top: 2px; } }

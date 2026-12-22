@@ -39,7 +39,7 @@
     $('get-h').textContent = name + ' past papers and mark schemes';
     $('get-a').textContent = 'Get ' + name + ' past papers'; $('get-a').href = spec.url;
     $('get-p').textContent = (pick.board === 'edexcel' ? 'On Pearson’s site, choose ' + (level.exam === 'GCSE' ? 'GCSE' : 'A level') + ', then Mathematics, then a series. ' : pick.board === 'eduqas' ? 'On the Eduqas site, search for GCSE Mathematics past papers. ' : '') +
-      'In the real exam you get about ' + secs + ' seconds a mark' + (same ? '' : ' on ' + p0.name) + '. In a session there’s no rush.';
+      'In the real exam you get about ' + secs + ' seconds a mark' + (same ? '' : ' on ' + p0.name) + '.';
     try { localStorage.setItem(KEY, JSON.stringify(pick)); } catch (e) { /* fine without */ }
   }
   form.addEventListener('change', function (e) {

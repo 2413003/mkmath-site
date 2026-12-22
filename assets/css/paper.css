@@ -80,5 +80,16 @@
   @page { size: A4; margin: 14mm 15mm; }
   body { background: #fff; } .mkh-host, .foot, .bar, .skip, .no-print { display: none !important; }
   .desk { margin: 0; padding: 0; background: none !important; border-radius: 0; } .exam { max-width: none; padding: 0; box-shadow: none; font-size: 12.5pt; }
-  .q { break-inside: avoid; } .q-space { display: block; height: calc(var(--m) * 17mm + 6mm); } .q-m { margin-top: 0; }
+  .q { break-inside: avoid; } .q-space { display: block; height: calc(var(--m) * 14mm + 6mm); } .q-m { margin-top: 0; }
 }
+
+/* ---------- Marks from a printed paper, the code for the host, and fixing ---------- */
+.yp form.grid { display: block; margin-top: 24px; } .g-row { display: flex; align-items: center; justify-content: space-between; gap: 6px 14px; flex-wrap: wrap; padding: 12px 0; border-bottom: 1px solid var(--line); }
+.g-row legend { float: left; flex: 1 1 108px; padding: 0; font-size: 16px; line-height: 1.3; } .g-row legend b { display: inline-block; min-width: 26px; font-weight: 700; }
+.g-in { display: flex; gap: 4px; } .g-in label { position: relative; } .g-in input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
+.g-in span { display: grid; place-items: center; width: 41px; height: 44px; border: 1px solid #c7c7cc; border-radius: 12px; font: 600 17px/1 var(--font); } .g-in input:checked + span { background: var(--ink); border-color: var(--ink); color: #fff; } .g-in input:focus-visible + span { outline: 3px solid var(--blue); outline-offset: 2px; }
+.g-row.miss .g-in span { border-color: var(--red); } .grid .btn.wide { margin-top: 24px; }
+.to-host { display: flex; align-items: center; gap: 16px; margin-bottom: 30px; padding: 14px; border-radius: 24px; background: var(--panel); } .to-host .qr { flex: 0 0 132px; width: 132px; height: 132px; border-radius: 12px; } .to-host strong { font: 700 20px/1.25 var(--font); letter-spacing: -.01em; } .to-host p { margin-top: 4px; color: var(--mute); }
+.way { display: grid; margin-top: 16px; padding: 4px 18px; border-radius: 16px; background: var(--wash); font: 19px/1.5 var(--print); } .way li { padding: 11px 0; } .way li + li { border-top: 1px solid rgba(35, 72, 240, .16); }
+.yp h2 + .mk { margin-top: 18px; } .lead + .mk { margin-top: 20px; }
+.next-up { margin-top: 40px; padding: 24px 22px 22px; border-radius: 24px; background: var(--panel); } .next-up h2 { margin-top: 0; } .next-up p { margin-top: 10px; } .next-up .btn { margin-top: 20px; }
